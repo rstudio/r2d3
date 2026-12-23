@@ -91,7 +91,7 @@ You can include D3 visualizations in an R Markdown document or R Notebook. You c
 output: html_document
 ---
 
-`r ````{r}
+`r ''````{r}
 library(r2d3)
 r2d3(data=c(0.3, 0.6, 0.8, 0.95, 0.40, 0.20), script = "barchart.js")
 ```
@@ -99,17 +99,17 @@ r2d3(data=c(0.3, 0.6, 0.8, 0.95, 0.40, 0.20), script = "barchart.js")
 
 <img src="images/bar_chart.png" class="illustration" width=600/>
 
-You can also include D3 visualization code inline using the `d3` R Markdown eng````
+You can also include D3 visualization code inline using the `d3` R Markdown engine:
 
 ````
-`r ````{r setup}
+`r ''````{r setup}
 library(r2d3)
-bars &lt;- c(10, 20, 30)
+bars <- c(10, 20, 30)
 ```
 ````
 
 ````
-`r ````{d3 data=bars, options=list(color = 'orange')}
+`r ''````{d3 data=bars, options=list(color = 'orange')}
 svg.selectAll('rect')
   .data(data)
   .enter()
